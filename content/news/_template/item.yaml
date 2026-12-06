@@ -3,7 +3,7 @@
 #
 # Datum publikace a slug se berou z názvu složky — tady se nevyplňují.
 
-# Na kterých webech se článek zobrazí (povolené: aiscr, amcr-info, amcr, digiarchiv):
+# Na kterých webech se článek zobrazí (povolené: aiscr, amcr-info, amcr, amcr-tr, amcr-test, digiarchiv):
 sites: [amcr-info]
 
 # Volitelný čas publikace (HH:MM):
