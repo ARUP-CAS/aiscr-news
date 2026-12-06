@@ -3,6 +3,8 @@
     "aiscr": "https://www.aiscr.cz/",
     "amcr-info": "https://amcr-info.aiscr.cz/",
     "amcr": "https://amcr.aiscr.cz/",
+    "amcr-tr": "https://amcr-tr.aiscr.cz/",
+    "amcr-test": "https://amcr-test.aiscr.cz/",
     "digiarchiv": "https://digiarchiv.aiscr.cz/"
   },
   "locales": [

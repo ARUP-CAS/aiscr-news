@@ -1,6 +1,6 @@
 # aiscr-news
 
-Sdílené **aktuality** a **quick-info** pro weby AIS CR (aiscr, amcr-info, amcr, digiarchiv).
+Sdílené **aktuality** a **quick-info** pro weby AIS CR (aiscr, amcr-info, amcr, amcr-tr, amcr-test, digiarchiv).
 Jeden zdroj pravdy: novinka se napíše jednou v Markdownu, označí se, kde se má zobrazit,
 a GitHub Action ji publikuje jako JSON feed na GitHub Pages. Weby si feed stahují za běhu.
 
@@ -136,4 +136,8 @@ INCLUDE_DRAFTS=1 npm run build   # totéž, ale i s koncepty (published: false)
 ```
 
 Weby (`sites`), jazyky a limity obrázků se nastavují v
-[config/config.json](config/config.json). Aktuálně: `aiscr`, `amcr-info`, `amcr`, `digiarchiv`.
+[config/config.json](config/config.json). Aktuálně: `aiscr`, `amcr-info`, `amcr`, `amcr-tr`, `amcr-test`, `digiarchiv`.
+
+- `amcr`, `amcr-tr` — novinky na úvodní stránce produkční a školicí instance AMČR; společné položky
+  (např. nové verze) mají v `item.yaml` oba weby: `sites: [amcr, amcr-tr]`.
+- `amcr-test` — jen testovací položky (titulky „TEST: …“) pro ověřování zobrazení na testovací instanci.
